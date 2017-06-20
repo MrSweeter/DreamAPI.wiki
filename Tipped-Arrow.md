@@ -28,7 +28,7 @@
 <tr><td>INSTANT_DAMAGE</td><td>1</td><td>1</td></tr>
 <tr><td>INSTANT_DAMAGE_II</td><td>1</td><td>2</td></tr>
 
-<tr><td>REGENERATION_LONG_II_LONG_II</td><td>60</td><td>2</td></tr>
+<tr><td>REGENERATION_LONG_II</td><td>60</td><td>2</td></tr>
 <tr><td>SPEED_LONG_II</td><td>4:00</td><td>2</td></tr>
 <tr><td>STRENGH_LONG_II</td><td>4:00</td><td>2</td></tr>
 <tr><td>JUMP_BOOST_LONG_II</td><td>4:00</td><td>2</td></tr>
