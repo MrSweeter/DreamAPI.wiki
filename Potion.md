@@ -43,8 +43,9 @@
 <tr><td>SLOWNESS_II</td><td>21</td><td>1</td></tr>
 <tr><td>SLOWNESS_LONG_II</td><td>60</td><td>1</td></tr>
 <tr><td>LUCK</td><td>5:00</td><td>1</td></tr>
-
-
+</table>
+<table>
+<th>Splash Potion</th><th>Time</th><th>Power</th>
 <tr><td>REGENERATION_SPLASH</td><td>45</td><td>1</td></tr>
 <tr><td>REGENERATION_LONG_SPLASH</td><td>1:30</td><td>1</td></tr>
 <tr><td>REGENERATION_II_SPLASH</td><td>22</td><td>1</td></tr>
@@ -88,8 +89,9 @@
 <tr><td>SLOWNESS_II_SPLASH</td><td>21</td><td>1</td></tr>
 <tr><td>SLOWNESS_LONG_II_SPLASH</td><td>60</td><td>1</td></tr>
 <tr><td>LUCK_SPLASH</td><td>5:00</td><td>1</td></tr>
-
-
+</table>
+<table>
+<th>Lingering Potion</th><th>Time</th><th>Power</th>
 <tr><td>REGENERATION_LINGERING</td><td>11</td><td>1</td></tr>
 <tr><td>REGENERATION_LONG_LINGERING</td><td>22</td><td>1</td></tr>
 <tr><td>REGENERATION_II_LINGERING</td><td>5</td><td>1</td></tr>
