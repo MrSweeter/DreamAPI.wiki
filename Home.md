@@ -1,7 +1,7 @@
 ## Download Javadoc [here](http://www.mediafire.com/file/pbp4533jot30h30/DreamAPI-Javadoc.zip) (2017-06-05 - V1.0)
 
 <table>
-<th><td>Tipped Arrow</td><td>Time</td><td>Power</td></th>
+<th>Tipped Arrow</th><th>Time</th><th>Power</th>
 <tr><td>SPEED_II</td><td>1:30</td><td>2</td></tr>
 <tr><td>FIRE_RESISTANCE</td><td>3:00</td><td>1</td></tr>
 <tr><td>FIRE_RESISTANCE_LONG</td><td>8:00</td><td>1</td></tr>
