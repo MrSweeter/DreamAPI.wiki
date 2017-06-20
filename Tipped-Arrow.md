@@ -1,6 +1,6 @@
 <table>
 <th>Tipped Arrow</th><th>Time</th><th>Power</th>
-<tr><td>SPEED_II</td><td>1:30</td><td>2</td></tr>
+<tr><td color=red>SPEED_II</td><td>1:30</td><td>2</td></tr>
 <tr><td>FIRE_RESISTANCE</td><td>3:00</td><td>1</td></tr>
 <tr><td>FIRE_RESISTANCE_LONG</td><td>8:00</td><td>1</td></tr>
 <tr><td>INSTANT_HEAL</td><td>1</td><td>1</td></tr>
