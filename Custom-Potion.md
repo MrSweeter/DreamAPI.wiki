@@ -1,4 +1,5 @@
 <table>
+<th>Positives Potions</th><th>Time</th><th>Power</th><th>Tags</th>
 <tr><td>HASTE</td><td>?</td><td>?</td><td>Custom</td></tr>
 <tr><td>HASTE_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
 <tr><td>HASTE_II</td><td>?</td><td>?</td><td>Custom</td></tr>
