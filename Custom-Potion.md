@@ -1,149 +1,149 @@
 <table>
-<th>Positives Potions</th><th>Time</th><th>Power</th><th>Tags</th>
-<tr><td>HASTE</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HASTE_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>RESISTANCE_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HEALTH_BOOST_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>ABSORPTION_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>SATURATION_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>GLOWING_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
+<tr><td>HASTE</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HASTE_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>RESISTANCE_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HEALTH_BOOST_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>ABSORPTION_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>SATURATION_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>GLOWING_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
 </table>
 <table>
 <th>NegativesPotions</th><th>Time</th><th>Power</th><th>Tags</th>
-<tr><td>BLINDNESS</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BLINDNESS_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>NAUSEA_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>MINING_FATIGUE_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>HUNGER_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>LEVITATION_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_LONG</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_LONG_II</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_LONG_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_II_SPLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_LONG_II_SLASH</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_LONG_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
-<tr><td>BAD_LUCK_LONG_II_LINGERING</td><td>45</td><td>1</td><td>Positive - Unbrewable - Custom</td></tr>
+<tr><td>BLINDNESS</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BLINDNESS_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>NAUSEA_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>MINING_FATIGUE_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>HUNGER_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>LEVITATION_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_LONG</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_LONG_II</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_LONG_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_II_SPLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_LONG_II_SLASH</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_LONG_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+<tr><td>BAD_LUCK_LONG_II_LINGERING</td><td>?</td><td>?</td><td>Custom</td></tr>
+</table>
